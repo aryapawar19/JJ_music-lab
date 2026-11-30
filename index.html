@@ -1,0 +1,656 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>J.J. Music Lab — Guitars, Repairs, Custom Builds and Lessons in Ulhasnagar</title>
+  <meta name="description" content="J.J. Music Lab in Ulhasnagar: acoustic and electric guitars, guitar servicing, custom builds, and Guitar, Keyboard, Cajon, Tabla and Singing lessons.">
+  <meta name="theme-color" content="#0f0e0c">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="J.J. Music Lab">
+  <meta property="og:description" content="Guitars, servicing, custom builds and music classes in Ulhasnagar.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2317140f'/%3E%3Ctext x='16' y='22' font-size='15' text-anchor='middle' fill='%23f4f1ea' font-family='Georgia,serif'%3EJJ%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MusicStore",
+    "name": "J.J. Music Lab",
+    "telephone": "+91 78238 03645",
+    "email": "jj.musiclab03@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Near Hitachi ATM, Subash Tekdi, Ambedkar Chowk",
+      "addressLocality": "Ulhasnagar",
+      "addressRegion": "Maharashtra",
+      "postalCode": "421004",
+      "addressCountry": "IN"
+    },
+    "sameAs": ["https://instagram.com/jj.musiclab"]
+  }
+  </script>
+  <script>
+    /* Apply the saved theme before first paint to avoid a flash */
+    (function () {
+      try {
+        var t = localStorage.getItem("jjml-theme");
+        if (t !== "light" && t !== "dark") {
+          t = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+        }
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="music-bg" id="musicBg" aria-hidden="true"><span class="staff staff-a"></span><span class="staff staff-b"></span></div>
+
+<!-- Icon sprite. Each icon is drawn once and reused with <use>. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M4 5.5h16v10.5H9.5L5 20v-4H4z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h3.5l1.8 4.5-2.3 1.6a11 11 0 0 0 5.9 5.9l1.6-2.3L20 15.5V19a1.5 1.5 0 0 1-1.5 1.5A15.5 15.5 0 0 1 3.5 5.5 1.5 1.5 0 0 1 5 4z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></symbol>
+  <symbol id="i-insta" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".5"/></symbol>
+  <symbol id="i-arrow-r" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-arrow-l" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+  <symbol id="i-arrow-u" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="11" height="11" rx="2"/><path d="M5 15.5V5.5a2 2 0 0 1 2-2h10"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8.5" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 5.2a3.5 3.5 0 0 1 0 6.6M18 14.2a6.5 6.5 0 0 1 3.5 5.8"/></symbol>
+  <symbol id="i-cake" viewBox="0 0 24 24"><path d="M4 21V11h16v10M4 15.5c2 1.5 4 1.5 6 0s4-1.5 6 0 4 1.5 4 1.5M12 11V7M12 4.5v.5"/></symbol>
+  <symbol id="i-note" viewBox="0 0 24 24"><ellipse cx="7" cy="17.5" rx="3.2" ry="2.4"/><path d="M10.2 17.5V4.5l9-2v11.5"/><ellipse cx="19.2" cy="13.5" rx="3.2" ry="2.4"/></symbol>
+  <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="5.5"/><path d="M8.5 13.5 7 21l5-2.5 5 2.5-1.5-7.5"/></symbol>
+</svg>
+
+<header class="site-nav" id="siteNav">
+  <div class="container nav-row">
+    <a class="brand" href="#home" data-route="home" aria-label="J.J. Music Lab, home">
+      <img class="brand-logo" src="assets/logo.png" alt="J.J. Music Lab logo" height="36">
+      <span class="brand-text">
+        <strong>J.J. MUSIC LAB</strong>
+        <small>GUITAR · KEYBOARD · SINGING</small>
+      </span>
+    </a>
+
+    <nav aria-label="Main">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" data-route="home">Home</a></li>
+        <li><a href="#guitars" data-route="guitars">Guitars</a></li>
+        <li><a href="#services" data-route="services">Services</a></li>
+        <li><a href="#custom" data-route="custom">Customize</a></li>
+        <li><a href="#classes" data-route="classes">Classes</a></li>
+        <li><a href="#about" data-route="about">About</a></li>
+        <li><a href="#gallery" data-route="gallery">Gallery</a></li>
+        <li><a href="#contact" data-route="contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light theme">
+        <svg class="icon i-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        <svg class="icon i-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+      </button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ================================ HOME ================================ -->
+<section class="page" id="home">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow hero-enter" style="--d:.05s">Ulhasnagar · Guitars, servicing and lessons</p>
+        <h1 class="hero-enter" style="--d:.15s">Your sound. <em>Your style.</em> Your guitar.</h1>
+        <p class="hero-lede hero-enter" style="--d:.28s">Guitars, servicing, one-of-a-kind customization and live music classes, all from a small studio that treats every instrument like it is the only one in the room.</p>
+        <div class="hero-actions hero-enter" style="--d:.38s">
+          <a class="btn btn-primary" href="#guitars" data-route="guitars">Explore guitars <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+          <a class="btn btn-whatsapp" href="https://wa.me/917823803645?text=Hi%20J.J.%20Music%20Lab%2C%20I%27d%20like%20to%20know%20more" target="_blank" rel="noopener">WhatsApp the studio</a>
+        </div>
+        <ul class="hero-facts hero-enter" style="--d:.48s">
+          <li><span class="fact-value">Trinity College London</span><span class="fact-label">Certified mentor</span></li>
+          <li><span class="fact-value">Guitar · Keyboard</span><span class="fact-label">Cajon · Tabla · Singing</span></li>
+        </ul>
+      </div>
+
+      <figure class="hero-figure hero-enter" style="--d:.2s">
+        <img src="assets/gallery5.png" width="900" height="1600">
+        <figcaption>On the showroom wall, checked and set up before sale.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">What we do</p>
+        <h2>One studio, four ways to make music</h2>
+        <p>From the first guitar you fall in love with to the first song you learn to play on it.</p>
+      </div>
+
+      <div class="offer-grid">
+        <a class="offer reveal" href="#guitars" data-route="guitars" style="--i:0">
+          <span class="offer-num">01</span>
+          <h3>Guitar showroom</h3>
+          <p>Acoustic, electric, bass and classical guitars, picked and set up before they reach you.</p>
+          <span class="offer-go">Browse guitars <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></span>
+        </a>
+        <a class="offer reveal" href="#services" data-route="services" style="--i:1">
+          <span class="offer-num">02</span>
+          <h3>Servicing and repair</h3>
+          <p>Setups, restrings, fret work and full restorations, done in-house.</p>
+          <span class="offer-go">See services <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></span>
+        </a>
+        <a class="offer reveal" href="#custom" data-route="custom" style="--i:2">
+          <span class="offer-num">03</span>
+          <h3>Custom guitars</h3>
+          <p>Your paint job, your hardware, your name on the headstock.</p>
+          <span class="offer-go">Start designing <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></span>
+        </a>
+        <a class="offer reveal" href="#classes" data-route="classes" style="--i:3">
+          <span class="offer-num">04</span>
+          <h3>Music classes</h3>
+          <p>Guitar, keyboard, cajon, tabla and singing, taught by a Trinity College London certified mentor.</p>
+          <span class="offer-go">View classes <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-tight">
+    <div class="container">
+      <div class="section-head row reveal">
+        <div>
+          <p class="eyebrow">The showroom</p>
+          <h2>Featured guitars</h2>
+        </div>
+        <div class="row-tools">
+          <div class="carousel-nav">
+            <button class="round-btn" id="carPrev" type="button" aria-label="Show previous guitars"><svg class="icon" aria-hidden="true"><use href="#i-arrow-l"/></svg></button>
+            <button class="round-btn" id="carNext" type="button" aria-label="Show next guitars"><svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></button>
+          </div>
+          <a class="btn btn-outline" href="#guitars" data-route="guitars">View all guitars</a>
+        </div>
+      </div>
+      <div class="carousel-track" id="featuredTrack" tabindex="0" aria-label="Featured guitars. Use the arrow keys to scroll."></div>
+    </div>
+  </section>
+
+  <section class="section section-tight">
+    <div class="container">
+      <div class="band reveal">
+        <div>
+          <p class="eyebrow">Meet the mentor</p>
+          <h2>Trinity College London certified, with hands-on studio experience.</h2>
+          <p>Every lesson and every setup at J.J. Music Lab is guided by hands-on studio experience, not theory alone.</p>
+        </div>
+        <a class="btn btn-light" href="#about" data-route="about">Read the full story</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-tight">
+    <div class="container cta-strip reveal">
+      <div>
+        <h2>Have a guitar in mind? Let's talk.</h2>
+        <p>WhatsApp, call, or drop by the studio in Ulhasnagar. Whichever is easiest.</p>
+      </div>
+      <div class="cta-actions">
+        <a class="btn btn-whatsapp" href="https://wa.me/917823803645" target="_blank" rel="noopener">WhatsApp us</a>
+        <a class="btn btn-outline" href="tel:+917823803645">Call the studio</a>
+        <a class="btn btn-outline" href="#contact" data-route="contact">Get directions</a>
+      </div>
+    </div>
+  </section>
+
+</section>
+
+<!-- ================================ GUITARS ================================ -->
+<section class="page" id="guitars">
+  <header class="page-hero">
+    <div class="container">
+      <p class="eyebrow">The showroom</p>
+      <h1>Find your next guitar</h1>
+      <p class="page-lede">A hand-picked range across acoustic, electric, bass and classical. Every guitar is checked and set up before it leaves the studio. Choose Enquire on any card to ask about it on WhatsApp.</p>
+    </div>
+  </header>
+
+  <section class="section section-first">
+    <div class="container">
+      <div class="filter-bar">
+        <label class="search">
+          <span class="visually-hidden">Search guitars</span>
+          <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+          <input type="search" id="guitarSearch" placeholder="Search by name, type or spec" autocomplete="off">
+        </label>
+        <div class="chips" id="typeChips" role="group" aria-label="Filter by type"></div>
+      </div>
+      <p class="result-count" id="resultCount" aria-live="polite"></p>
+      <div class="guitar-grid" id="guitarGrid"></div>
+      <div class="empty-state" id="emptyState" hidden>
+        <p>No guitars match that search.</p>
+        <button class="btn btn-outline btn-sm" id="clearFilters" type="button">Clear filters</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-tight">
+    <div class="container">
+      <div class="band reveal">
+        <div>
+          <p class="eyebrow">Not on the wall?</p>
+          <h2>Don't see the one you want?</h2>
+          <p>Tell us your budget, style and preferred brand. We will help you find or source the right guitar.</p>
+        </div>
+        <a class="btn btn-light" href="https://wa.me/917823803645?text=Hi%2C%20I%27m%20looking%20for%20a%20guitar%20-%20can%20you%20help%3F" target="_blank" rel="noopener">Enquire on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+</section>
+
+<!-- ================================ SERVICES ================================ -->
+<section class="page" id="services">
+  <header class="page-hero">
+    <div class="container">
+      <p class="eyebrow">Keep it playing</p>
+      <h1>Guitar services</h1>
+      <p class="page-lede">Old guitar buzzing, a new guitar that needs a proper setup, or something in between. Our service bench handles it.</p>
+    </div>
+  </header>
+
+  <section class="section section-first">
+    <div class="container">
+      <div class="service-list">
+        <div class="service-row reveal">
+          <span class="idx">01</span>
+          <h3>Guitar servicing</h3>
+          <p>Full check-up covering strings, tuning stability, neck relief and general playability.</p>
+          <a class="btn btn-outline btn-sm" href="https://wa.me/917823803645?text=I%27d%20like%20to%20book%20a%20guitar%20service" target="_blank" rel="noopener">Book a service</a>
+        </div>
+        <div class="service-row reveal">
+          <span class="idx">02</span>
+          <h3>Repair</h3>
+          <p>Cracks, loose bracing, electronics faults and hardware issues, repaired by hand.</p>
+          <a class="btn btn-outline btn-sm" href="https://wa.me/917823803645?text=I%20need%20a%20guitar%20repair" target="_blank" rel="noopener">Book a repair</a>
+        </div>
+        <div class="service-row reveal">
+          <span class="idx">03</span>
+          <h3>Maintenance</h3>
+          <p>Fretboard conditioning, cleaning, hardware tightening and seasonal care.</p>
+          <a class="btn btn-outline btn-sm" href="https://wa.me/917823803645?text=I%27d%20like%20guitar%20maintenance" target="_blank" rel="noopener">Book maintenance</a>
+        </div>
+        <div class="service-row reveal">
+          <span class="idx">04</span>
+          <h3>Setup and intonation</h3>
+          <p>Action, intonation and pickup height dialled in for how you actually play.</p>
+          <a class="btn btn-outline btn-sm" href="https://wa.me/917823803645?text=I%27d%20like%20a%20guitar%20setup" target="_blank" rel="noopener">Book a setup</a>
+        </div>
+        <div class="service-row reveal">
+          <span class="idx">05</span>
+          <h3>String replacement</h3>
+          <p>Fresh strings fitted and tuned, with guidance on the right gauge for your style.</p>
+          <a class="btn btn-outline btn-sm" href="https://wa.me/917823803645?text=I%20need%20new%20strings%20fitted" target="_blank" rel="noopener">Book now</a>
+        </div>
+        <div class="service-row reveal">
+          <span class="idx">06</span>
+          <h3>Something else?</h3>
+          <p>Not sure what your guitar needs? Send a photo or voice note on WhatsApp and we will advise.</p>
+          <a class="btn btn-whatsapp btn-sm" href="https://wa.me/917823803645" target="_blank" rel="noopener">Ask on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</section>
+
+<!-- ================================ CUSTOMIZE ================================ -->
+<section class="page" id="custom">
+  <header class="page-hero">
+    <div class="container">
+      <p class="eyebrow">Make it yours</p>
+      <h1>Custom guitars, built around you</h1>
+      <p class="page-lede">This is what sets J.J. Music Lab apart from an ordinary guitar shop: a guitar finished exactly the way you imagined it.</p>
+    </div>
+  </header>
+
+  <section class="section section-first">
+    <div class="container custom-grid">
+      <div class="reveal">
+        <p class="eyebrow">Finishes and work</p>
+        <ul class="finish-list" style="margin-top:28px">
+          <li><span>01</span><span>Custom paint</span></li>
+          <li><span>02</span><span>Design finish</span></li>
+          <li><span>03</span><span>Hardware swap</span></li>
+          <li><span>04</span><span>Personalization</span></li>
+          <li><span>05</span><span>Wood and grain</span></li>
+          <li><span>06</span><span>Full rebuild</span></li>
+        </ul>
+      </div>
+
+      <div class="reveal" style="--i:1">
+        <p class="eyebrow">The journey</p>
+        <h2 class="display" style="font-size:2rem;margin-top:16px;margin-bottom:32px">How customization works</h2>
+        <ol class="steps" style="list-style:none">
+          <li class="step"><span class="step-dot">1</span><div><h3>Browse examples</h3><p>See past custom builds for design and hardware inspiration.</p></div></li>
+          <li class="step"><span class="step-dot">2</span><div><h3>Choose your requirement</h3><p>Pick a paint finish, hardware change, personalization or a full custom build.</p></div></li>
+          <li class="step"><span class="step-dot">3</span><div><h3>Request a consultation</h3><p>Share your idea, budget and timeline with the studio.</p></div></li>
+          <li class="step"><span class="step-dot">4</span><div><h3>We build it together</h3><p>You get updates as your guitar takes shape, from start to finish.</p></div></li>
+          <li class="step"><span class="step-dot">5</span><div><h3>Confirm on WhatsApp</h3><p>Final details, pricing and pickup are all settled over chat.</p></div></li>
+        </ol>
+        <a class="btn btn-whatsapp" style="margin-top:36px" href="https://wa.me/917823803645?text=I%27d%20like%20to%20discuss%20a%20custom%20guitar" target="_blank" rel="noopener">Request a consultation</a>
+      </div>
+    </div>
+  </section>
+</section>
+
+<!-- ================================ CLASSES ================================ -->
+<section class="page" id="classes">
+  <header class="page-hero">
+    <div class="container">
+      <p class="eyebrow">Learn to play</p>
+      <h1>Music classes at J.J. Music Lab</h1>
+      <p class="page-lede">Five instruments, one mentor, and a studio built for actually learning to play, not just watching videos about it.</p>
+    </div>
+  </header>
+
+  <section class="section section-first">
+    <div class="container">
+      <div class="class-grid">
+        <article class="class-card reveal" style="--i:0">
+          <span class="class-num">01</span>
+          <h3>Guitar</h3>
+          <p>Acoustic and electric, from open chords to solos.</p>
+          <a class="link-arrow" href="https://wa.me/917823803645?text=I%27d%20like%20to%20join%20guitar%20classes" target="_blank" rel="noopener">Join or enquire <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+        </article>
+        <article class="class-card reveal" style="--i:1">
+          <span class="class-num">02</span>
+          <h3>Keyboard</h3>
+          <p>Scales, chords, and playing your favourite songs.</p>
+          <a class="link-arrow" href="https://wa.me/917823803645?text=I%27d%20like%20to%20join%20keyboard%20classes" target="_blank" rel="noopener">Join or enquire <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+        </article>
+        <article class="class-card reveal" style="--i:2">
+          <span class="class-num">03</span>
+          <h3>Cajon</h3>
+          <p>Rhythm fundamentals and groove building.</p>
+          <a class="link-arrow" href="https://wa.me/917823803645?text=I%27d%20like%20to%20join%20cajon%20classes" target="_blank" rel="noopener">Join or enquire <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+        </article>
+        <article class="class-card reveal" style="--i:3">
+          <span class="class-num">04</span>
+          <h3>Tabla</h3>
+          <p>Traditional rhythms taught the classical way.</p>
+          <a class="link-arrow" href="https://wa.me/917823803645?text=I%27d%20like%20to%20join%20tabla%20classes" target="_blank" rel="noopener">Join or enquire <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+        </article>
+        <article class="class-card reveal" style="--i:4">
+          <span class="class-num">05</span>
+          <h3>Singing</h3>
+          <p>Breath control, pitch and performance confidence.</p>
+          <a class="link-arrow" href="https://wa.me/917823803645?text=I%27d%20like%20to%20join%20singing%20classes" target="_blank" rel="noopener">Join or enquire <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+        </article>
+      </div>
+
+      <div class="info-grid reveal">
+        <div class="info-item"><h3>Batches and timings</h3><p>Weekday and weekend batches. Message us for the current schedule.</p></div>
+        <div class="info-item"><h3>Group and one-on-one</h3><p>Learn in a small group or go one-on-one with the mentor.</p></div>
+        <div class="info-item"><h3>All age groups</h3><p>Classes suited to kids, teens and adults alike.</p></div>
+        <div class="info-item"><h3>Mentor-led</h3><p>Every class is guided by a Trinity College London certified mentor.</p></div>
+      </div>
+
+      <div class="reveal" style="margin-top:56px">
+        <a class="btn btn-whatsapp" href="https://wa.me/917823803645?text=I%27d%20like%20to%20know%20more%20about%20music%20classes" target="_blank" rel="noopener">Ask about classes on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+</section>
+
+<!-- ================================ ABOUT ================================ -->
+<section class="page" id="about">
+  <header class="page-hero">
+    <div class="container">
+      <p class="eyebrow">About us</p>
+      <h1>Built by a musician, run like a studio</h1>
+    </div>
+  </header>
+
+  <section class="section section-first">
+    <div class="container about-single">
+      <div class="reveal">
+        <p class="about-lede">J.J. Music Lab started as more than a guitar shop. It is a working studio where instruments are sold, repaired, customized and taught, all under one roof in Ulhasnagar.</p>
+        <p class="about-body">Every guitar that leaves the studio and every student who walks in gets the same hands-on attention. The studio is run end to end by its owner, who also teaches and performs.</p>
+      </div>
+      
+    </div>
+  </section>
+
+  <section class="section section-tight">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Credentials</p>
+        <h2>What the studio is built on</h2>
+      </div>
+      <dl class="credentials reveal">
+        <div class="credential"><dt>Trinity College London</dt><dd>Certified in Rock and Pop Guitar</dd></div>
+        <div class="credential"><dt>Studio owner</dt><dd>Runs J.J. Music Lab end to end</dd></div>
+        <div class="credential"><dt>Private instruction</dt><dd>One-on-one and group teaching</dd></div>
+        <div class="credential"><dt>Live performance</dt><dd>Active performing musician</dd></div>
+        <div class="credential"><dt>Event management</dt><dd>Experience running music programs and events</dd></div>
+      </dl>
+      <div class="reveal" style="margin-top:48px">
+        <a class="btn btn-primary" href="#contact" data-route="contact">Get in touch</a>
+      </div>
+    </div>
+  </section>
+</section>
+
+<!-- ================================ GALLERY ================================ -->
+<section class="page" id="gallery">
+  <header class="page-hero">
+    <div class="container">
+      <p class="eyebrow">A look inside</p>
+      <h1>Gallery</h1>
+      <p class="page-lede">A peek at the showroom, the students and the work that happens between the two. Select any photo to view it larger.</p>
+    </div>
+  </header>
+
+  <section class="section section-first">
+    <div class="container">
+      
+
+      <div class="gallery-grid">
+        <figure class="gallery-item" data-cat="studio">
+          <button class="gallery-open" type="button" data-full="assets/gallery1.png" >
+            <img src="assets/gallery1.png" loading="lazy" width="900" height="1600">
+          </button>
+          <figcaption>Black cutaway acoustic</figcaption>
+        </figure>
+          <button class="gallery-open" type="button" data-full="assets/gallery2.png" >
+            <img src="assets/gallery2.png" loading="lazy" width="900" height="1600">
+          </button>
+        </figure>
+        <figure class="gallery-item" data-cat="studio">
+          <button class="gallery-open" type="button" data-full="assets/gallery 3.png" >
+            <img src="assets/gallery 3.png" loading="lazy" width="900" height="1600">
+          </button>
+        </figure>
+        <figure class="gallery-item" data-cat="studio">
+          <button class="gallery-open" type="button" data-full="assets/gallery4.png">
+            <img src="assets/gallery4.png"  loading="lazy" width="900" height="1600">
+          </button>
+        </figure>
+        <figure class="gallery-item" data-cat="studio">
+          <button class="gallery-open" type="button" data-full="assets/gallery5.png" >
+            <img src="assets/gallery5.png" loading="lazy" width="900" height="1600">
+          </button>
+        </figure>
+        <figure class="gallery-item" data-cat="studio">
+          <button class="gallery-open" type="button" data-full="assets/gallery6.jpg" >
+            <img src="assets/gallery6.jpg" loading="lazy" width="900" height="1600">
+          </button>
+        </figure>
+      </div>
+
+      <p class="gallery-note">See more of the studio on Instagram at <a href="https://instagram.com/jj.musiclab" target="_blank" rel="noopener">@JJ.MUSICLAB</a>.</p>
+    </div>
+  </section>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+    <button class="lb-close" id="lbClose" type="button" aria-label="Close photo"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <img id="lbImg" src="" alt="">
+    <p id="lbCap"></p>
+  </dialog>
+</section>
+
+<!-- ================================ CONTACT ================================ -->
+<section class="page" id="contact">
+  <header class="page-hero">
+    <div class="container">
+      <p class="eyebrow">Get in touch</p>
+      <h1>Come say hello</h1>
+      <p class="page-lede">Message us, call, or drop by the studio. We are happy to help you find a guitar, book a service, or start a class.</p>
+    </div>
+  </header>
+
+  <section class="section section-first">
+    <div class="container contact-grid">
+      <div class="reveal">
+        <ul class="contact-list">
+          <li>
+            <span class="icon-wrap"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></span>
+            <div>
+              <h3>Studio address</h3>
+              <p>J.J. Music Lab, near Hitachi ATM, Subash Tekdi, Ambedkar Chowk, Ulhasnagar 421004</p>
+              <a class="link-arrow" href="https://www.google.com/maps/search/?api=1&amp;query=J.J.+Music+Lab+Ambedkar+Chowk+Ulhasnagar" target="_blank" rel="noopener" style="margin-top:10px">Open in Google Maps <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+            </div>
+          </li>
+          <li>
+            <span class="icon-wrap"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span>
+            <div>
+              <h3>WhatsApp and phone</h3>
+              <a href="tel:+917823803645">+91 78238 03645</a>
+              <button class="copy-btn" type="button" data-copy="+917823803645">Copy number</button>
+            </div>
+          </li>
+          <li>
+            <span class="icon-wrap"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></span>
+            <div>
+              <h3>Email</h3>
+              <a href="mailto:jj.musiclab03@gmail.com">jj.musiclab03@gmail.com</a>
+              <button class="copy-btn" type="button" data-copy="jj.musiclab03@gmail.com">Copy email</button>
+            </div>
+          </li>
+          <li>
+            <span class="icon-wrap"><svg class="icon" aria-hidden="true"><use href="#i-insta"/></svg></span>
+            <div>
+              <h3>Instagram</h3>
+              <a href="https://instagram.com/jj.musiclab" target="_blank" rel="noopener">@JJ.MUSICLAB</a>
+            </div>
+          </li>
+        </ul>
+
+        <div class="map-frame">
+          <iframe
+            src="https://www.google.com/maps?q=J.J.%20Music%20Lab%2C%20Ambedkar%20Chowk%2C%20Ulhasnagar%2C%20Maharashtra%20421004&amp;output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Map showing J.J. Music Lab in Ulhasnagar"></iframe>
+        </div>
+      </div>
+
+      <div class="enquiry reveal" style="--i:1">
+        <h2>Send an enquiry</h2>
+        <p>This opens a WhatsApp chat with your details already written in. Nothing you type here is stored on this website.</p>
+        <form id="enquiryForm">
+          <div class="field">
+            <label for="fName">Name</label>
+            <input id="fName" name="name" type="text" required autocomplete="name">
+          </div>
+          <div class="field">
+            <label for="fPhone">Phone (optional)</label>
+            <input id="fPhone" name="phone" type="tel" autocomplete="tel">
+          </div>
+          <div class="field">
+            <label for="fTopic">I am interested in</label>
+            <select id="fTopic" name="topic">
+              <option>Buying a guitar</option>
+              <option>Servicing or repair</option>
+              <option>A custom build</option>
+              <option>Music classes</option>
+              <option>Something else</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="fMsg">Message</label>
+            <textarea id="fMsg" name="message" rows="5" required></textarea>
+          </div>
+          <button class="btn btn-whatsapp" type="submit">Send on WhatsApp <svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg></button>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img class="brand-logo" src="assets/logo.png" alt="J.J. Music Lab logo" height="36">
+          <span>J.J. MUSIC LAB</span>
+        </div>
+        <p class="footer-note">Guitars, servicing, custom builds and music classes from one studio in Ulhasnagar.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="#guitars" data-route="guitars">Guitars</a></li>
+          <li><a href="#services" data-route="services">Services</a></li>
+          <li><a href="#custom" data-route="custom">Customize</a></li>
+          <li><a href="#classes" data-route="classes">Classes</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Studio</h3>
+        <ul>
+          <li><a href="#about" data-route="about">About</a></li>
+          <li><a href="#gallery" data-route="gallery">Gallery</a></li>
+          <li><a href="#contact" data-route="contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Visit</h3>
+        <p>Near Hitachi ATM, Subash Tekdi, Ambedkar Chowk, Ulhasnagar 421004</p>
+        <p style="margin-top:10px">+91 78238 03645<br>jj.musiclab03@gmail.com</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> J.J. Music Lab. All rights reserved.</span>
+      <span>Instagram: @JJ.MUSICLAB</span>
+    </div>
+  </div>
+</footer>
+
+<a class="float-wa" href="https://wa.me/917823803645" target="_blank" rel="noopener" aria-label="Chat with J.J. Music Lab on WhatsApp">
+  <svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg><span>Chat with us</span>
+</a>
+<button class="back-top" id="backTop" type="button" aria-label="Back to top">
+  <svg class="icon" aria-hidden="true"><use href="#i-arrow-u"/></svg>
+</button>
+
+<script src="guitars-data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
